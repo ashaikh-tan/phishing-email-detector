@@ -1,0 +1,21 @@
+text,label
+"Congratulations! You won a free iPhone. Click now",phishing
+"Your bank account has been suspended. Verify immediately",phishing
+"Claim your lottery prize today",phishing
+"Urgent: Update your password using this link",phishing
+"You have received a PayPal payment. Login to verify",phishing
+"Click here to claim your Amazon gift card",phishing
+"Your account will be deleted unless verified",phishing
+"Free Netflix subscription available now",phishing
+"Security alert: unusual login attempt detected",phishing
+"Confirm your credit card details immediately",phishing
+"Meeting scheduled for tomorrow",safe
+"Project submission deadline is next week",safe
+"Team lunch planned on Friday",safe
+"Your Amazon order has been shipped",safe
+"Class timings updated for next semester",safe
+"Your interview is scheduled for Monday",safe
+"Monthly salary credited successfully",safe
+"Reminder: Doctor appointment tomorrow",safe
+"Assignment marks have been uploaded",safe
+"Happy birthday! Have a great day",safe
